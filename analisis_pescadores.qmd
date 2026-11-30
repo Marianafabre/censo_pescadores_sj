@@ -45,7 +45,7 @@ Aquellos ciudadanos que tengan dudas o requieran información adicional, pueden 
 
 La estrategia de abordaje consistió en "barridas" por los principales puntos de pesca del departamento apuntando principalmente a relevar los hogares de personas que trabajan en el sector. La identificación se realizó de forma directa, y en un segundo paso, por la técnica de bola de nieve, que permitió llegar a los pescadores a través de la referencia de sus pares anteriormente contactados.
 
-Se localizaron 78 personas que trabajan en la pesca, pertenecientes a 53 hogares y 62 embarcaciones.
+Se localizaron 78 personas que trabajan en la pesca, pertenecientes a 53 hogares y 62 embarcaciones. Corresponde aclarar que si bien el objetivo fue enumerar a toda la población de pescadores artesanales ubicados en la costa del Río de la Plata del departamento de San José entre las fechas mencionadas más abajo (metodología Censo), no se descarta la ocurrencia de omisiones. Estas omisiones pudieron ocurrir por no localización de algún pescador en los puntos relevados o por la presencia de estos en algún punto geográfico no identificado con presencia de pescadores. De cualquier manera se entiende que estas eventuales omisiones no son significativas y por lo tanto no afectan los análisis.
 
 La encuesta se dividió en dos módulos: vivienda, hogares y personas por un lado y por otro, unidades de producción (embarcaciones). Las dimensiones principales fueron: ubicación y tenencia de la vivienda; calidad de la vivienda y servicios básicos; composición del hogar; datos básicos de las personas; educación y salud; arraigo; perfil laboral e ingresos de la pesca; organización, participación y capacitación; percepción de desafíos y problemas. En el módulo relativo a la unidad de producción se identifican las siguientes dimensiones: identificación técnica y formalización; propulsión y seguridad; artes de pesca; esfuerzo y captura, comercialización y precios y finalmente, tripulación.
 
@@ -1755,15 +1755,15 @@ La cuarta parte, sostuvo que el problema principal es el relativo a los bajos pr
 
 Según localidad los problemas principales más mencionados fueron:
 
-- Arazatí: Es la única localidad donde la Formalización aparece como la principal preocupación (25%), seguida por el Clima (10,7%) y los Precios bajos (10,7%).
+-   Arazatí: Es la única localidad donde la Formalización aparece como la principal preocupación (25%), seguida por el Clima (10,7%) y los Precios bajos (10,7%).
 
-- Kiyú-Ordeig: Casi la mitad de los pescadores (44,4%) señaló los Precios bajos como su principal preocupación.
+-   Kiyú-Ordeig: Casi la mitad de los pescadores (44,4%) señaló los Precios bajos como su principal preocupación.
 
-- Penino: Este puerto presenta una mirada más vinculada a lo estructural y lo institucional. La Infraestructura (19%), seguida por las demandas hacia DINARA (14,3%) y los Precios bajos (14,3%), demuestran que el foco está puesto en las condiciones materiales para operar y en la regulación estatal.
+-   Penino: Este puerto presenta una mirada más vinculada a lo estructural y lo institucional. La Infraestructura (19%), seguida por las demandas hacia DINARA (14,3%) y los Precios bajos (14,3%), demuestran que el foco está puesto en las condiciones materiales para operar y en la regulación estatal.
 
-- Boca del Cufré: La principal queja son los Precios bajos (21,4%), pero llama la atención que un 14,3% señale a la Prefectura como el problema más relevante. Esto indica un conflicto específico con la autoridad portuaria o los controles en esa zona.
+-   Boca del Cufré: La principal queja son los Precios bajos (21,4%), pero llama la atención que un 14,3% señale a la Prefectura como el problema más relevante. Esto indica un conflicto específico con la autoridad portuaria o los controles en esa zona.
 
-- Otras localidades: En "Otra" (agrupación de respuestas sueltas), prima la Contaminación (40%). En Colonia Wilson, el único registro válido apunta a los lobos marinos, un conflicto muy localizado con la fauna.
+-   Otras localidades: En "Otra" (agrupación de respuestas sueltas), prima la Contaminación (40%). En Colonia Wilson, el único registro válido apunta a los lobos marinos, un conflicto muy localizado con la fauna.
 
 \newpage
 
@@ -1845,11 +1845,11 @@ Hay dos respuestas que rompen el tono positivo general y merecen señalarse apar
 
 Tres ideas ordenan el conjunto:
 
-- Autonomía como núcleo identitario: ser independiente, ser patrón, trabajar para uno mismo. Es lo que distingue a la pesca de un empleo asalariado.
+-   Autonomía como núcleo identitario: ser independiente, ser patrón, trabajar para uno mismo. Es lo que distingue a la pesca de un empleo asalariado.
 
-- Bienestar subjetivo: libertad, tranquilidad, paz. No es solo una libertad formal, es una experiencia cotidiana de vivir sin presiones externas.
+-   Bienestar subjetivo: libertad, tranquilidad, paz. No es solo una libertad formal, es una experiencia cotidiana de vivir sin presiones externas.
 
-- Vocación y pertenencia: gusto por la actividad y vínculo con el entorno natural y el territorio.
+-   Vocación y pertenencia: gusto por la actividad y vínculo con el entorno natural y el territorio.
 
 Por último, se recaban algunas observaciones generales, donde vale la pena destacar las menciones a la merma percibida sobre la cantidad de pescado en los últimos 5 años, el mal estado de las bajadas en varios puntos y lo difícil que resulta mantener el monotributo fuera de zafra.
 
